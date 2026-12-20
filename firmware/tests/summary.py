@@ -83,7 +83,23 @@ def read_run(folder, build):
     return r, diag
 
 
+def verify_manifest(root, manifest):
+    expected = {}
+    for line in manifest.read_text(encoding="utf-8").splitlines():
+        match = re.fullmatch(r"([0-9a-f]{64})  (.+)", line)
+        if match:
+            checksum, name = match.groups()
+            require(name not in expected, "duplicate manifest entry")
+            expected[name] = checksum
+    actual = {p.relative_to(root).as_posix(): digest(p.read_bytes())
+              for p in root.rglob("*") if p.is_file()}
+    require(bool(expected) and expected == actual, "archive checksum or file list")
+
+
 def evaluate(root=RAW):
+    manifest = root.resolve().parents[1]/"derived"/("us4-"+root.name)/"manifest.md"
+    if manifest.exists():
+        verify_manifest(root, manifest)
     build = load(root/"build.json")
     audit({k: build[k] for k in (*EXPERIMENT, "config_id")}, dict(EXPERIMENT, config_id=CID))
     for key in ("image_id", "build_id"):
@@ -127,6 +143,9 @@ def evaluate(root=RAW):
 
 
 if __name__ == "__main__":
-    report, _ = evaluate(Path(sys.argv[1]) if len(sys.argv) > 1 else RAW)
+    try:
+        report, _ = evaluate(Path(sys.argv[1]) if len(sys.argv) > 1 else RAW)
+    except (ValueError, KeyError, TypeError, OSError, IndexError) as exc:
+        report = {"decision": {"pass": False}, "errors": [str(exc)]}
     print(json.dumps(report, indent=2))
     sys.exit(0 if report["decision"]["pass"] else 1)

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Segoe UI,Arial,sans-serif">
+<title>Распределение задержек внутри серий</title><rect width="1200" height="660" fill="white"/>
+<text x="56.00" y="44.00" font-size="18" fill="#006e74" text-anchor="start" font-weight="700">ESP32   /   MICRO SPEECH INT8     •     c21-v2</text>
+<text x="1140.00" y="44.00" font-size="18" fill="#486477" text-anchor="end" font-weight="400">02 / 05</text>
+<text x="56.00" y="94.00" font-size="34" fill="#122c42" text-anchor="start" font-weight="700">Распределение задержек внутри серий</text>
+<path d="M56.00 592.00L1140.00 592.00" stroke="#dce6ee" stroke-width="1"/>
+<text x="56.00" y="631.00" font-size="18" fill="#486477" text-anchor="start" font-weight="400">Ширина интервала 26 мкс. Левая граница входит в интервал. По вертикали — число вызовов.</text>
+<path d="M132.00 526.00L1128.00 526.00" stroke="#dce6ee" stroke-width="1"/>
+<text x="116.00" y="532.00" font-size="17" fill="#486477" text-anchor="end" font-weight="400">0</text>
+<path d="M132.00 451.20L1128.00 451.20" stroke="#dce6ee" stroke-width="1"/>
+<text x="116.00" y="457.20" font-size="17" fill="#486477" text-anchor="end" font-weight="400">160</text>
+<path d="M132.00 376.40L1128.00 376.40" stroke="#dce6ee" stroke-width="1"/>
+<text x="116.00" y="382.40" font-size="17" fill="#486477" text-anchor="end" font-weight="400">320</text>
+<path d="M132.00 301.60L1128.00 301.60" stroke="#dce6ee" stroke-width="1"/>
+<text x="116.00" y="307.60" font-size="17" fill="#486477" text-anchor="end" font-weight="400">480</text>
+<path d="M132.00 226.80L1128.00 226.80" stroke="#dce6ee" stroke-width="1"/>
+<text x="116.00" y="232.80" font-size="17" fill="#486477" text-anchor="end" font-weight="400">640</text>
+<path d="M132.00 152.00L1128.00 152.00" stroke="#dce6ee" stroke-width="1"/>
+<text x="116.00" y="158.00" font-size="17" fill="#486477" text-anchor="end" font-weight="400">800</text>
+<text x="116.00" y="129.00" font-size="16" fill="#486477" text-anchor="end" font-weight="400">вызовы</text>
+<text x="820.00" y="132.00" font-size="18" fill="#006e74" text-anchor="middle" font-weight="400">■ №46</text>
+<rect x="1088.16" y="525.53" width="13.28" height="0.47" fill="#006e74"><title>№46 · [252850, 252876) мкс · 1</title></rect>
+<rect x="132.00" y="152.00" width="13.28" height="374.00" fill="#006e74"><title>№46 · [252226, 252252) мкс · 800</title></rect>
+<rect x="1048.32" y="152.47" width="13.28" height="373.53" fill="#006e74"><title>№46 · [252824, 252850) мкс · 799</title></rect>
+<text x="940.00" y="132.00" font-size="18" fill="#4759b2" text-anchor="middle" font-weight="400">■ №47</text>
+<rect x="1101.44" y="525.53" width="13.28" height="0.47" fill="#4759b2"><title>№47 · [252850, 252876) мкс · 1</title></rect>
+<rect x="145.28" y="152.00" width="13.28" height="374.00" fill="#4759b2"><title>№47 · [252226, 252252) мкс · 800</title></rect>
+<rect x="1061.60" y="152.47" width="13.28" height="373.53" fill="#4759b2"><title>№47 · [252824, 252850) мкс · 799</title></rect>
+<text x="1060.00" y="132.00" font-size="18" fill="#b7471c" text-anchor="middle" font-weight="400">■ №48</text>
+<rect x="1114.72" y="525.53" width="13.28" height="0.47" fill="#b7471c"><title>№48 · [252850, 252876) мкс · 1</title></rect>
+<rect x="158.56" y="152.00" width="13.28" height="374.00" fill="#b7471c"><title>№48 · [252226, 252252) мкс · 800</title></rect>
+<rect x="1074.88" y="152.47" width="13.28" height="373.53" fill="#b7471c"><title>№48 · [252824, 252850) мкс · 799</title></rect>
+<text x="132.00" y="560.00" font-size="16" fill="#122c42" text-anchor="middle" font-weight="400">252226</text>
+<text x="291.36" y="560.00" font-size="16" fill="#122c42" text-anchor="middle" font-weight="400">252330</text>
+<text x="450.72" y="560.00" font-size="16" fill="#122c42" text-anchor="middle" font-weight="400">252434</text>
+<text x="610.08" y="560.00" font-size="16" fill="#122c42" text-anchor="middle" font-weight="400">252538</text>
+<text x="769.44" y="560.00" font-size="16" fill="#122c42" text-anchor="middle" font-weight="400">252642</text>
+<text x="928.80" y="560.00" font-size="16" fill="#122c42" text-anchor="middle" font-weight="400">252746</text>
+<text x="1088.16" y="560.00" font-size="16" fill="#122c42" text-anchor="middle" font-weight="400">252850</text>
+</svg>

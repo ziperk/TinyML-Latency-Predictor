@@ -55,3 +55,29 @@ class Control(unittest.TestCase):
         lines = encode(fixture()).encode().splitlines(keepends=True)
         self.assertEqual(missing(b"".join(lines[:4]+lines[5:]+lines[-1:]), 12), 1)
         self.assertEqual(missing(b"", 12), 12)
+
+    def test_manifest(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from config_id import digest
+        from summary import verify_manifest
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)/"exp"
+            root.mkdir()
+            path = root/"serial.log"
+            path.write_bytes(b"evidence")
+            manifest = root.parent/"manifest.md"
+            manifest.write_text(digest(path.read_bytes())+"  serial.log", encoding="utf-8")
+            verify_manifest(root, manifest)
+            path.write_bytes(b"replacement")
+            with self.assertRaises(ValueError):
+                verify_manifest(root, manifest)
+
+    def test_exact_bound_and_one_over(self):
+        for key in ("median", "p95"):
+            base = stats([100000]*10+[130000]*10)
+            for difference in (12640, 12641):
+                last = dict(base)
+                last[key] += difference
+                result = decide([base, base, last], 12640, 12640)
+                self.assertEqual(result["pass"], difference == 12640)
