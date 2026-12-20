@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Segoe UI,Arial,sans-serif">
+<title>Разброс задержек после каждого сброса</title><rect width="1200" height="660" fill="white"/>
+<text x="56.00" y="44.00" font-size="18" fill="#006e74" text-anchor="start" font-weight="700">ESP32   /   MICRO SPEECH INT8     •     c21-v2</text>
+<text x="1140.00" y="44.00" font-size="18" fill="#486477" text-anchor="end" font-weight="400">03 / 05</text>
+<text x="56.00" y="94.00" font-size="34" fill="#122c42" text-anchor="start" font-weight="700">Разброс задержек после каждого сброса</text>
+<path d="M56.00 592.00L1140.00 592.00" stroke="#dce6ee" stroke-width="1"/>
+<text x="56.00" y="631.00" font-size="18" fill="#486477" text-anchor="start" font-weight="400">Прямоугольник — Q25–Q75, тёмная линия — медиана. Усы показывают минимум и максимум.</text>
+<path d="M132.00 526.00L1128.00 526.00" stroke="#dce6ee" stroke-width="1"/>
+<text x="116.00" y="532.00" font-size="17" fill="#486477" text-anchor="end" font-weight="400">252190</text>
+<path d="M132.00 451.20L1128.00 451.20" stroke="#dce6ee" stroke-width="1"/>
+<text x="116.00" y="457.20" font-size="17" fill="#486477" text-anchor="end" font-weight="400">252335</text>
+<path d="M132.00 376.40L1128.00 376.40" stroke="#dce6ee" stroke-width="1"/>
+<text x="116.00" y="382.40" font-size="17" fill="#486477" text-anchor="end" font-weight="400">252480</text>
+<path d="M132.00 301.60L1128.00 301.60" stroke="#dce6ee" stroke-width="1"/>
+<text x="116.00" y="307.60" font-size="17" fill="#486477" text-anchor="end" font-weight="400">252625</text>
+<path d="M132.00 226.80L1128.00 226.80" stroke="#dce6ee" stroke-width="1"/>
+<text x="116.00" y="232.80" font-size="17" fill="#486477" text-anchor="end" font-weight="400">252770</text>
+<path d="M132.00 152.00L1128.00 152.00" stroke="#dce6ee" stroke-width="1"/>
+<text x="116.00" y="158.00" font-size="17" fill="#486477" text-anchor="end" font-weight="400">252915</text>
+<text x="116.00" y="129.00" font-size="16" fill="#486477" text-anchor="end" font-weight="400">мкс</text>
+<text x="298.00" y="566.00" font-size="21" fill="#006e74" text-anchor="middle" font-weight="700">№46</text>
+<path d="M298.00 494.53L298.00 183.98" stroke="#006e74" stroke-width="3"/>
+<rect x="230" y="188.11" width="136" height="306.42" fill="white" stroke="#006e74" stroke-width="3"/>
+<rect x="230" y="188.11" width="136" height="306.42" fill="#006e74" opacity=".18"/>
+<path d="M230.00 494.53L366.00 494.53" stroke="#122c42" stroke-width="5"/>
+<path d="M273.00 494.53L323.00 494.53" stroke="#006e74" stroke-width="3"/>
+<path d="M273.00 183.98L323.00 183.98" stroke="#006e74" stroke-width="3"/>
+<text x="298.00" y="347.32" font-size="17" fill="#006e74" text-anchor="middle" font-weight="400">IQR 594</text>
+<text x="630.00" y="566.00" font-size="21" fill="#4759b2" text-anchor="middle" font-weight="700">№47</text>
+<path d="M630.00 494.53L630.00 183.98" stroke="#4759b2" stroke-width="3"/>
+<rect x="562" y="188.11" width="136" height="306.42" fill="white" stroke="#4759b2" stroke-width="3"/>
+<rect x="562" y="188.11" width="136" height="306.42" fill="#4759b2" opacity=".18"/>
+<path d="M562.00 494.53L698.00 494.53" stroke="#122c42" stroke-width="5"/>
+<path d="M605.00 494.53L655.00 494.53" stroke="#4759b2" stroke-width="3"/>
+<path d="M605.00 183.98L655.00 183.98" stroke="#4759b2" stroke-width="3"/>
+<text x="630.00" y="347.32" font-size="17" fill="#4759b2" text-anchor="middle" font-weight="400">IQR 594</text>
+<text x="962.00" y="566.00" font-size="21" fill="#b7471c" text-anchor="middle" font-weight="700">№48</text>
+<path d="M962.00 494.53L962.00 183.98" stroke="#b7471c" stroke-width="3"/>
+<rect x="894" y="188.11" width="136" height="306.42" fill="white" stroke="#b7471c" stroke-width="3"/>
+<rect x="894" y="188.11" width="136" height="306.42" fill="#b7471c" opacity=".18"/>
+<path d="M894.00 494.53L1030.00 494.53" stroke="#122c42" stroke-width="5"/>
+<path d="M937.00 494.53L987.00 494.53" stroke="#b7471c" stroke-width="3"/>
+<path d="M937.00 183.98L987.00 183.98" stroke="#b7471c" stroke-width="3"/>
+<text x="962.00" y="347.32" font-size="17" fill="#b7471c" text-anchor="middle" font-weight="400">IQR 594</text>
+</svg>

@@ -1,6 +1,7 @@
 #pragma once
 
 #include <array>
+#include <cstddef>
 #include <cstdint>
 
 namespace model {
@@ -10,4 +11,7 @@ const char *prepare_input();
 const char *invoke();
 const char *read_output(Output &result);
 const char *check();
-}  // namespace model
+const Output &expected();
+size_t used();
+const char *timed_invoke(int64_t &start, int64_t &end);
+}

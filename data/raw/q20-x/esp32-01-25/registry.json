@@ -1,0 +1,12 @@
+{
+  "started": true,
+  "prompt": {
+    "exp": "q20-x",
+    "run": "esp32-01-25",
+    "config_id": "bcdbcdfeb01a082c5c8328ae824872808508fa37c793077abf85d962372ef97a",
+    "protocol_id": "4f01a0bdc88578046a2ed3a9369253c97d25d16a9dc35fcd7773fa6273f431ad",
+    "build_id": "e30d5c53d273631a9e63a8e997de67fbc732c6c4a2b670eecc1586c829167fad"
+  },
+  "sha256": "c36631765a0cf02b820f9e2c09586247ea1772363545007c59304ed68cbd54be",
+  "d": 25281.8
+}

@@ -1,0 +1,90 @@
+{
+  "exp": "c20-v1",
+  "attempts": [
+    "esp32-01-41",
+    "esp32-01-42"
+  ],
+  "series": [
+    {
+      "run": "esp32-01-41",
+      "n": 1600,
+      "q1": 252252,
+      "median": 252252,
+      "q3": 252846,
+      "p95": 252846,
+      "iqr": 594,
+      "max": 252854,
+      "h": 1,
+      "E": 1,
+      "scale_us": 998362,
+      "snapshots_us": 3352,
+      "counters_us": 24978,
+      "last_us": 624963648,
+      "span_us": 609305600,
+      "first": [
+        252846,
+        252846
+      ],
+      "all_calls": [
+        252252,
+        252846
+      ],
+      "warmup": [
+        [
+          252252,
+          252846
+        ],
+        [
+          252252,
+          252846
+        ],
+        [
+          252252,
+          252846
+        ]
+      ],
+      "max_window_us": 505735,
+      "residuals": {
+        "empty": {
+          "min": 28,
+          "median": 28,
+          "p95": 28,
+          "max": 68,
+          "fraction": 0.5715796753590171,
+          "span_us": 39320041
+        },
+        "warmup": {
+          "min": 43,
+          "median": 43,
+          "p95": 43,
+          "max": 44,
+          "fraction": 8.505916569735127e-05,
+          "span_us": 89905608
+        },
+        "control": {
+          "min": 43,
+          "median": 43,
+          "p95": 43,
+          "max": 44,
+          "fraction": 8.504859306657198e-05,
+          "span_us": 479905608
+        }
+      }
+    }
+  ],
+  "failed": 1,
+  "failure_rate": 0.5,
+  "missing": 22,
+  "loss_rate": 0.0025252525252525255,
+  "errors": [
+    "attempt count/order",
+    "esp32-01-42: missing sample"
+  ],
+  "decision": {
+    "pass": false,
+    "median": null,
+    "median_pass": false,
+    "p95": null,
+    "p95_pass": false
+  }
+}

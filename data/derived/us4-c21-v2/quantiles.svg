@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Segoe UI,Arial,sans-serif">
+<title>Медиана и p95 после каждого сброса</title><rect width="1200" height="660" fill="white"/>
+<text x="56.00" y="44.00" font-size="18" fill="#006e74" text-anchor="start" font-weight="700">ESP32   /   MICRO SPEECH INT8     •     c21-v2</text>
+<text x="1140.00" y="44.00" font-size="18" fill="#486477" text-anchor="end" font-weight="400">04 / 05</text>
+<text x="56.00" y="94.00" font-size="34" fill="#122c42" text-anchor="start" font-weight="700">Медиана и p95 после каждого сброса</text>
+<path d="M56.00 592.00L1140.00 592.00" stroke="#dce6ee" stroke-width="1"/>
+<text x="56.00" y="631.00" font-size="18" fill="#486477" text-anchor="start" font-weight="400">Круг — медиана, ромб — p95. Подписи показывают значения в мкс по рангам 800 и 1520.</text>
+<path d="M132.00 526.00L1128.00 526.00" stroke="#dce6ee" stroke-width="1"/>
+<text x="116.00" y="532.00" font-size="17" fill="#486477" text-anchor="end" font-weight="400">252190</text>
+<path d="M132.00 451.20L1128.00 451.20" stroke="#dce6ee" stroke-width="1"/>
+<text x="116.00" y="457.20" font-size="17" fill="#486477" text-anchor="end" font-weight="400">252335</text>
+<path d="M132.00 376.40L1128.00 376.40" stroke="#dce6ee" stroke-width="1"/>
+<text x="116.00" y="382.40" font-size="17" fill="#486477" text-anchor="end" font-weight="400">252480</text>
+<path d="M132.00 301.60L1128.00 301.60" stroke="#dce6ee" stroke-width="1"/>
+<text x="116.00" y="307.60" font-size="17" fill="#486477" text-anchor="end" font-weight="400">252625</text>
+<path d="M132.00 226.80L1128.00 226.80" stroke="#dce6ee" stroke-width="1"/>
+<text x="116.00" y="232.80" font-size="17" fill="#486477" text-anchor="end" font-weight="400">252770</text>
+<path d="M132.00 152.00L1128.00 152.00" stroke="#dce6ee" stroke-width="1"/>
+<text x="116.00" y="158.00" font-size="17" fill="#486477" text-anchor="end" font-weight="400">252915</text>
+<text x="116.00" y="129.00" font-size="16" fill="#486477" text-anchor="end" font-weight="400">мкс</text>
+<text x="298.00" y="566.00" font-size="21" fill="#006e74" text-anchor="middle" font-weight="700">№46</text>
+<path d="M298.00 494.53L298.00 188.11" stroke="#006e74" stroke-width="2"/>
+<circle cx="298.00" cy="494.53" r="9" fill="#006e74"><title>252251</title></circle>
+<path transform="translate(298 188.11)" d="M0 -12L12 0L0 12L-12 0Z" fill="#006e74"/>
+<text x="320.00" y="500.53" font-size="19" fill="#122c42" text-anchor="start" font-weight="400">252251</text>
+<text x="320.00" y="194.11" font-size="19" fill="#122c42" text-anchor="start" font-weight="400">252845</text>
+<text x="630.00" y="566.00" font-size="21" fill="#4759b2" text-anchor="middle" font-weight="700">№47</text>
+<path d="M630.00 494.53L630.00 188.11" stroke="#4759b2" stroke-width="2"/>
+<circle cx="630.00" cy="494.53" r="9" fill="#4759b2"><title>252251</title></circle>
+<path transform="translate(630 188.11)" d="M0 -12L12 0L0 12L-12 0Z" fill="#4759b2"/>
+<text x="652.00" y="500.53" font-size="19" fill="#122c42" text-anchor="start" font-weight="400">252251</text>
+<text x="652.00" y="194.11" font-size="19" fill="#122c42" text-anchor="start" font-weight="400">252845</text>
+<text x="962.00" y="566.00" font-size="21" fill="#b7471c" text-anchor="middle" font-weight="700">№48</text>
+<path d="M962.00 494.53L962.00 188.11" stroke="#b7471c" stroke-width="2"/>
+<circle cx="962.00" cy="494.53" r="9" fill="#b7471c"><title>252251</title></circle>
+<path transform="translate(962 188.11)" d="M0 -12L12 0L0 12L-12 0Z" fill="#b7471c"/>
+<text x="984.00" y="500.53" font-size="19" fill="#122c42" text-anchor="start" font-weight="400">252251</text>
+<text x="984.00" y="194.11" font-size="19" fill="#122c42" text-anchor="start" font-weight="400">252845</text>
+</svg>

@@ -1,4 +1,5 @@
 #include "model_runner.h"
+#include "esp_timer.h"
 
 #include <cstdio>
 #include <cstring>
@@ -103,4 +104,17 @@ const char *check()
     std::printf("Restored reference_id=%s\n", kReferenceId);
     return nullptr;
 }
-}  // namespace model
+
+const Output &expected() { return kExpected; }
+size_t used() { return runner->arena_used_bytes(); }
+
+const char *timed_invoke(int64_t &start, int64_t &end)
+{
+    const auto t0 = esp_timer_get_time();
+    const auto status = runner->Invoke();
+    const auto t1 = esp_timer_get_time();
+    start = t0;
+    end = t1;
+    return status == kTfLiteOk ? nullptr : "invoke";
+}
+}
