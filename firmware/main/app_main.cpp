@@ -8,6 +8,10 @@
 #include "journal.h"
 #include "passport.h"
 
+#ifdef TML_LOAD
+void load_session(const char *run, const char *build);
+#endif
+
 namespace {
 Session session{cfg, {}, {}, 0, {}, 0, 0};
 TaskHandle_t manager;
@@ -109,6 +113,11 @@ void manage(void *)
     auto app = esp_app_get_description();
     for (int i = 0; i < 32; ++i)
         snprintf(session.build+2*i, 3, "%02x", app->app_elf_sha256[i]);
+#ifdef TML_LOAD
+    load_session(session.run, session.build);
+    vTaskDelete(nullptr);
+    return;
+#endif
     printf("READY exp=%s run=%s config_id=%s protocol_id=%s build_id=%s\n",
            cfg.exp, session.run, cfg.id, cfg.protocol, session.build);
     journal::drain();

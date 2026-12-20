@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="700" viewBox="0 0 1160 700" font-family="Segoe UI,Arial" fill="#15354b">
+<rect width="1160" height="700" fill="white"/>
+<text x="64" y="48" text-anchor="start" font-size="30">ESP32   /   Задержка и активность конкурента</text>
+<text x="64" y="83" text-anchor="start" font-size="19">Вверху — время Invoke, мс. Внизу — доля процессорного времени, %.</text>
+<rect x="96" y="132" width="202" height="470" fill="#f3f8fa"/>
+<path d="M96 132 L96 602" stroke="#d3e2e8"/>
+<text x="197" y="122" text-anchor="middle" font-size="19">control</text>
+<path d="M298 132 L298 602" stroke="#d3e2e8"/>
+<text x="399" y="122" text-anchor="middle" font-size="19">constant</text>
+<rect x="500" y="132" width="202" height="470" fill="#f3f8fa"/>
+<path d="M500 132 L500 602" stroke="#d3e2e8"/>
+<text x="601" y="122" text-anchor="middle" font-size="19">low1</text>
+<path d="M702 132 L702 602" stroke="#d3e2e8"/>
+<text x="803" y="122" text-anchor="middle" font-size="19">high</text>
+<rect x="904" y="132" width="202" height="470" fill="#f3f8fa"/>
+<path d="M904 132 L904 602" stroke="#d3e2e8"/>
+<text x="1005" y="122" text-anchor="middle" font-size="19">low2</text>
+<path d="M1106 132 L1106 602" stroke="#d3e2e8"/>
+<path d="M96 350.0 L1106 350.0" stroke="#d3e2e8"/>
+<text x="80" y="355.0" text-anchor="end" font-size="16">0</text>
+<path d="M96 310.0 L1106 310.0" stroke="#d3e2e8"/>
+<text x="80" y="315.0" text-anchor="end" font-size="16">100</text>
+<path d="M96 270.0 L1106 270.0" stroke="#d3e2e8"/>
+<text x="80" y="275.0" text-anchor="end" font-size="16">200</text>
+<path d="M96 230.0 L1106 230.0" stroke="#d3e2e8"/>
+<text x="80" y="235.0" text-anchor="end" font-size="16">300</text>
+<path d="M96 190.0 L1106 190.0" stroke="#d3e2e8"/>
+<text x="80" y="195.0" text-anchor="end" font-size="16">400</text>
+<path d="M96 150.0 L1106 150.0" stroke="#d3e2e8"/>
+<text x="80" y="155.0" text-anchor="end" font-size="16">500</text>
+<path d="M96 600.0 L1106 600.0" stroke="#d3e2e8"/>
+<text x="80" y="605.0" text-anchor="end" font-size="16">0</text>
+<path d="M96 550.0 L1106 550.0" stroke="#d3e2e8"/>
+<text x="80" y="555.0" text-anchor="end" font-size="16">25</text>
+<path d="M96 500.0 L1106 500.0" stroke="#d3e2e8"/>
+<text x="80" y="505.0" text-anchor="end" font-size="16">50</text>
+<path d="M96 450.0 L1106 450.0" stroke="#d3e2e8"/>
+<text x="80" y="455.0" text-anchor="end" font-size="16">75</text>
+<path d="M96 400.0 L1106 400.0" stroke="#d3e2e8"/>
+<text x="80" y="405.0" text-anchor="end" font-size="16">100</text>
+<circle cx="108.625" cy="248.93" r="4" fill="#005974"><title>№3 · elapsed_us = 252667.000</title></circle>
+<text x="108.625" y="626" text-anchor="middle" font-size="15">3</text>
+<circle cx="133.875" cy="248.94" r="4" fill="#005974"><title>№4 · elapsed_us = 252651.000</title></circle>
+<circle cx="159.125" cy="248.93" r="4" fill="#005974"><title>№5 · elapsed_us = 252667.000</title></circle>
+<text x="159.125" y="626" text-anchor="middle" font-size="15">5</text>
+<circle cx="184.375" cy="248.94" r="4" fill="#005974"><title>№6 · elapsed_us = 252651.000</title></circle>
+<circle cx="209.625" cy="248.93" r="4" fill="#005974"><title>№7 · elapsed_us = 252667.000</title></circle>
+<text x="209.625" y="626" text-anchor="middle" font-size="15">7</text>
+<circle cx="234.875" cy="248.94" r="4" fill="#005974"><title>№8 · elapsed_us = 252651.000</title></circle>
+<circle cx="260.125" cy="248.93" r="4" fill="#005974"><title>№9 · elapsed_us = 252667.000</title></circle>
+<text x="260.125" y="626" text-anchor="middle" font-size="15">9</text>
+<circle cx="285.375" cy="248.94" r="4" fill="#005974"><title>№10 · elapsed_us = 252651.000</title></circle>
+<circle cx="310.625" cy="223.86" r="4" fill="#005974"><title>№13 · elapsed_us = 315339.000</title></circle>
+<text x="310.625" y="626" text-anchor="middle" font-size="15">13</text>
+<circle cx="335.875" cy="223.87" r="4" fill="#005974"><title>№14 · elapsed_us = 315323.000</title></circle>
+<circle cx="361.125" cy="223.86" r="4" fill="#005974"><title>№15 · elapsed_us = 315339.000</title></circle>
+<text x="361.125" y="626" text-anchor="middle" font-size="15">15</text>
+<circle cx="386.375" cy="223.87" r="4" fill="#005974"><title>№16 · elapsed_us = 315323.000</title></circle>
+<circle cx="411.625" cy="223.86" r="4" fill="#005974"><title>№17 · elapsed_us = 315339.000</title></circle>
+<text x="411.625" y="626" text-anchor="middle" font-size="15">17</text>
+<circle cx="436.875" cy="223.87" r="4" fill="#005974"><title>№18 · elapsed_us = 315323.000</title></circle>
+<circle cx="462.125" cy="223.86" r="4" fill="#005974"><title>№19 · elapsed_us = 315339.000</title></circle>
+<text x="462.125" y="626" text-anchor="middle" font-size="15">19</text>
+<circle cx="487.375" cy="223.87" r="4" fill="#005974"><title>№20 · elapsed_us = 315323.000</title></circle>
+<circle cx="512.625" cy="237.50" r="4" fill="#005974"><title>№23 · elapsed_us = 281260.000</title></circle>
+<text x="512.625" y="626" text-anchor="middle" font-size="15">23</text>
+<circle cx="537.875" cy="237.50" r="4" fill="#005974"><title>№24 · elapsed_us = 281245.000</title></circle>
+<circle cx="563.125" cy="237.50" r="4" fill="#005974"><title>№25 · elapsed_us = 281260.000</title></circle>
+<text x="563.125" y="626" text-anchor="middle" font-size="15">25</text>
+<circle cx="588.375" cy="237.50" r="4" fill="#005974"><title>№26 · elapsed_us = 281245.000</title></circle>
+<circle cx="613.625" cy="237.50" r="4" fill="#005974"><title>№27 · elapsed_us = 281260.000</title></circle>
+<text x="613.625" y="626" text-anchor="middle" font-size="15">27</text>
+<circle cx="638.875" cy="237.50" r="4" fill="#005974"><title>№28 · elapsed_us = 281245.000</title></circle>
+<circle cx="664.125" cy="237.50" r="4" fill="#005974"><title>№29 · elapsed_us = 281260.000</title></circle>
+<text x="664.125" y="626" text-anchor="middle" font-size="15">29</text>
+<circle cx="689.375" cy="237.50" r="4" fill="#005974"><title>№30 · elapsed_us = 281245.000</title></circle>
+<circle cx="714.625" cy="181.35" r="4" fill="#005974"><title>№33 · elapsed_us = 421619.000</title></circle>
+<text x="714.625" y="626" text-anchor="middle" font-size="15">33</text>
+<circle cx="739.875" cy="181.36" r="4" fill="#005974"><title>№34 · elapsed_us = 421603.000</title></circle>
+<circle cx="765.125" cy="181.35" r="4" fill="#005974"><title>№35 · elapsed_us = 421619.000</title></circle>
+<text x="765.125" y="626" text-anchor="middle" font-size="15">35</text>
+<circle cx="790.375" cy="181.36" r="4" fill="#005974"><title>№36 · elapsed_us = 421603.000</title></circle>
+<circle cx="815.625" cy="181.35" r="4" fill="#005974"><title>№37 · elapsed_us = 421619.000</title></circle>
+<text x="815.625" y="626" text-anchor="middle" font-size="15">37</text>
+<circle cx="840.875" cy="181.36" r="4" fill="#005974"><title>№38 · elapsed_us = 421603.000</title></circle>
+<circle cx="866.125" cy="181.35" r="4" fill="#005974"><title>№39 · elapsed_us = 421619.000</title></circle>
+<text x="866.125" y="626" text-anchor="middle" font-size="15">39</text>
+<circle cx="891.375" cy="181.36" r="4" fill="#005974"><title>№40 · elapsed_us = 421603.000</title></circle>
+<circle cx="916.625" cy="237.50" r="4" fill="#005974"><title>№43 · elapsed_us = 281260.000</title></circle>
+<text x="916.625" y="626" text-anchor="middle" font-size="15">43</text>
+<circle cx="941.875" cy="237.50" r="4" fill="#005974"><title>№44 · elapsed_us = 281245.000</title></circle>
+<circle cx="967.125" cy="237.50" r="4" fill="#005974"><title>№45 · elapsed_us = 281260.000</title></circle>
+<text x="967.125" y="626" text-anchor="middle" font-size="15">45</text>
+<circle cx="992.375" cy="237.50" r="4" fill="#005974"><title>№46 · elapsed_us = 281245.000</title></circle>
+<circle cx="1017.625" cy="237.50" r="4" fill="#005974"><title>№47 · elapsed_us = 281260.000</title></circle>
+<text x="1017.625" y="626" text-anchor="middle" font-size="15">47</text>
+<circle cx="1042.875" cy="237.50" r="4" fill="#005974"><title>№48 · elapsed_us = 281245.000</title></circle>
+<circle cx="1068.125" cy="237.50" r="4" fill="#005974"><title>№49 · elapsed_us = 281260.000</title></circle>
+<text x="1068.125" y="626" text-anchor="middle" font-size="15">49</text>
+<circle cx="1093.375" cy="237.50" r="4" fill="#005974"><title>№50 · elapsed_us = 281245.000</title></circle>
+<polyline points="108.62,248.93 133.88,248.94 159.12,248.93 184.38,248.94 209.62,248.93 234.88,248.94 260.12,248.93 285.38,248.94 310.62,223.86 335.88,223.87 361.12,223.86 386.38,223.87 411.62,223.86 436.88,223.87 462.12,223.86 487.38,223.87 512.62,237.50 537.88,237.50 563.12,237.50 588.38,237.50 613.62,237.50 638.88,237.50 664.12,237.50 689.38,237.50 714.62,181.35 739.88,181.36 765.12,181.35 790.38,181.36 815.62,181.35 840.88,181.36 866.12,181.35 891.38,181.36 916.62,237.50 941.88,237.50 967.12,237.50 992.38,237.50 1017.62,237.50 1042.88,237.50 1068.12,237.50 1093.38,237.50" fill="none" stroke="#005974" stroke-width="2"/>
+<circle cx="108.625" cy="600.00" r="4" fill="#9d3e13"><title>№3 · before_pct = 0.000</title></circle>
+<circle cx="133.875" cy="600.00" r="4" fill="#9d3e13"><title>№4 · before_pct = 0.000</title></circle>
+<circle cx="159.125" cy="600.00" r="4" fill="#9d3e13"><title>№5 · before_pct = 0.000</title></circle>
+<circle cx="184.375" cy="600.00" r="4" fill="#9d3e13"><title>№6 · before_pct = 0.000</title></circle>
+<circle cx="209.625" cy="600.00" r="4" fill="#9d3e13"><title>№7 · before_pct = 0.000</title></circle>
+<circle cx="234.875" cy="600.00" r="4" fill="#9d3e13"><title>№8 · before_pct = 0.000</title></circle>
+<circle cx="260.125" cy="600.00" r="4" fill="#9d3e13"><title>№9 · before_pct = 0.000</title></circle>
+<circle cx="285.375" cy="600.00" r="4" fill="#9d3e13"><title>№10 · before_pct = 0.000</title></circle>
+<circle cx="310.625" cy="553.05" r="4" fill="#9d3e13"><title>№13 · before_pct = 23.474</title></circle>
+<circle cx="335.875" cy="552.97" r="4" fill="#9d3e13"><title>№14 · before_pct = 23.514</title></circle>
+<circle cx="361.125" cy="552.97" r="4" fill="#9d3e13"><title>№15 · before_pct = 23.516</title></circle>
+<circle cx="386.375" cy="552.97" r="4" fill="#9d3e13"><title>№16 · before_pct = 23.514</title></circle>
+<circle cx="411.625" cy="552.97" r="4" fill="#9d3e13"><title>№17 · before_pct = 23.516</title></circle>
+<circle cx="436.875" cy="552.97" r="4" fill="#9d3e13"><title>№18 · before_pct = 23.514</title></circle>
+<circle cx="462.125" cy="552.97" r="4" fill="#9d3e13"><title>№19 · before_pct = 23.516</title></circle>
+<circle cx="487.375" cy="552.97" r="4" fill="#9d3e13"><title>№20 · before_pct = 23.514</title></circle>
+<circle cx="512.625" cy="578.62" r="4" fill="#9d3e13"><title>№23 · before_pct = 10.692</title></circle>
+<circle cx="537.875" cy="578.58" r="4" fill="#9d3e13"><title>№24 · before_pct = 10.711</title></circle>
+<circle cx="563.125" cy="578.58" r="4" fill="#9d3e13"><title>№25 · before_pct = 10.712</title></circle>
+<circle cx="588.375" cy="578.58" r="4" fill="#9d3e13"><title>№26 · before_pct = 10.711</title></circle>
+<circle cx="613.625" cy="578.50" r="4" fill="#9d3e13"><title>№27 · before_pct = 10.752</title></circle>
+<circle cx="638.875" cy="578.38" r="4" fill="#9d3e13"><title>№28 · before_pct = 10.811</title></circle>
+<circle cx="664.125" cy="578.38" r="4" fill="#9d3e13"><title>№29 · before_pct = 10.812</title></circle>
+<circle cx="689.375" cy="578.38" r="4" fill="#9d3e13"><title>№30 · before_pct = 10.811</title></circle>
+<circle cx="714.625" cy="513.58" r="4" fill="#9d3e13"><title>№33 · before_pct = 43.211</title></circle>
+<circle cx="739.875" cy="513.42" r="4" fill="#9d3e13"><title>№34 · before_pct = 43.289</title></circle>
+<circle cx="765.125" cy="513.42" r="4" fill="#9d3e13"><title>№35 · before_pct = 43.292</title></circle>
+<circle cx="790.375" cy="513.42" r="4" fill="#9d3e13"><title>№36 · before_pct = 43.289</title></circle>
+<circle cx="815.625" cy="513.42" r="4" fill="#9d3e13"><title>№37 · before_pct = 43.292</title></circle>
+<circle cx="840.875" cy="513.42" r="4" fill="#9d3e13"><title>№38 · before_pct = 43.289</title></circle>
+<circle cx="866.125" cy="513.42" r="4" fill="#9d3e13"><title>№39 · before_pct = 43.292</title></circle>
+<circle cx="891.375" cy="513.42" r="4" fill="#9d3e13"><title>№40 · before_pct = 43.289</title></circle>
+<circle cx="916.625" cy="578.42" r="4" fill="#9d3e13"><title>№43 · before_pct = 10.792</title></circle>
+<circle cx="941.875" cy="578.38" r="4" fill="#9d3e13"><title>№44 · before_pct = 10.811</title></circle>
+<circle cx="967.125" cy="578.38" r="4" fill="#9d3e13"><title>№45 · before_pct = 10.812</title></circle>
+<circle cx="992.375" cy="578.38" r="4" fill="#9d3e13"><title>№46 · before_pct = 10.811</title></circle>
+<circle cx="1017.625" cy="578.38" r="4" fill="#9d3e13"><title>№47 · before_pct = 10.812</title></circle>
+<circle cx="1042.875" cy="578.38" r="4" fill="#9d3e13"><title>№48 · before_pct = 10.811</title></circle>
+<circle cx="1068.125" cy="578.38" r="4" fill="#9d3e13"><title>№49 · before_pct = 10.812</title></circle>
+<circle cx="1093.375" cy="578.38" r="4" fill="#9d3e13"><title>№50 · before_pct = 10.811</title></circle>
+<polyline points="108.62,600.00 133.88,600.00 159.12,600.00 184.38,600.00 209.62,600.00 234.88,600.00 260.12,600.00 285.38,600.00 310.62,553.05 335.88,552.97 361.12,552.97 386.38,552.97 411.62,552.97 436.88,552.97 462.12,552.97 487.38,552.97 512.62,578.62 537.88,578.58 563.12,578.58 588.38,578.58 613.62,578.50 638.88,578.38 664.12,578.38 689.38,578.38 714.62,513.58 739.88,513.42 765.12,513.42 790.38,513.42 815.62,513.42 840.88,513.42 866.12,513.42 891.38,513.42 916.62,578.42 941.88,578.38 967.12,578.38 992.38,578.38 1017.62,578.38 1042.88,578.38 1068.12,578.38 1093.38,578.38" fill="none" stroke="#9d3e13" stroke-width="2"/>
+<circle cx="108.625" cy="600.00" r="4" fill="#5342bc"><title>№3 · diagnostic_pct = 0.000</title></circle>
+<circle cx="133.875" cy="600.00" r="4" fill="#5342bc"><title>№4 · diagnostic_pct = 0.000</title></circle>
+<circle cx="159.125" cy="600.00" r="4" fill="#5342bc"><title>№5 · diagnostic_pct = 0.000</title></circle>
+<circle cx="184.375" cy="600.00" r="4" fill="#5342bc"><title>№6 · diagnostic_pct = 0.000</title></circle>
+<circle cx="209.625" cy="600.00" r="4" fill="#5342bc"><title>№7 · diagnostic_pct = 0.000</title></circle>
+<circle cx="234.875" cy="600.00" r="4" fill="#5342bc"><title>№8 · diagnostic_pct = 0.000</title></circle>
+<circle cx="260.125" cy="600.00" r="4" fill="#5342bc"><title>№9 · diagnostic_pct = 0.000</title></circle>
+<circle cx="285.375" cy="600.00" r="4" fill="#5342bc"><title>№10 · diagnostic_pct = 0.000</title></circle>
+<circle cx="310.625" cy="560.40" r="4" fill="#5342bc"><title>№13 · diagnostic_pct = 19.798</title></circle>
+<circle cx="335.875" cy="560.40" r="4" fill="#5342bc"><title>№14 · diagnostic_pct = 19.798</title></circle>
+<circle cx="361.125" cy="560.40" r="4" fill="#5342bc"><title>№15 · diagnostic_pct = 19.798</title></circle>
+<circle cx="386.375" cy="560.40" r="4" fill="#5342bc"><title>№16 · diagnostic_pct = 19.798</title></circle>
+<circle cx="411.625" cy="560.40" r="4" fill="#5342bc"><title>№17 · diagnostic_pct = 19.798</title></circle>
+<circle cx="436.875" cy="560.40" r="4" fill="#5342bc"><title>№18 · diagnostic_pct = 19.798</title></circle>
+<circle cx="462.125" cy="560.40" r="4" fill="#5342bc"><title>№19 · diagnostic_pct = 19.798</title></circle>
+<circle cx="487.375" cy="560.40" r="4" fill="#5342bc"><title>№20 · diagnostic_pct = 19.798</title></circle>
+<circle cx="512.625" cy="579.81" r="4" fill="#5342bc"><title>№23 · diagnostic_pct = 10.094</title></circle>
+<circle cx="537.875" cy="579.81" r="4" fill="#5342bc"><title>№24 · diagnostic_pct = 10.094</title></circle>
+<circle cx="563.125" cy="579.81" r="4" fill="#5342bc"><title>№25 · diagnostic_pct = 10.094</title></circle>
+<circle cx="588.375" cy="579.81" r="4" fill="#5342bc"><title>№26 · diagnostic_pct = 10.094</title></circle>
+<circle cx="613.625" cy="579.81" r="4" fill="#5342bc"><title>№27 · diagnostic_pct = 10.094</title></circle>
+<circle cx="638.875" cy="579.81" r="4" fill="#5342bc"><title>№28 · diagnostic_pct = 10.094</title></circle>
+<circle cx="664.125" cy="579.81" r="4" fill="#5342bc"><title>№29 · diagnostic_pct = 10.094</title></circle>
+<circle cx="689.375" cy="579.81" r="4" fill="#5342bc"><title>№30 · diagnostic_pct = 10.094</title></circle>
+<circle cx="714.625" cy="520.03" r="4" fill="#5342bc"><title>№33 · diagnostic_pct = 39.984</title></circle>
+<circle cx="739.875" cy="520.03" r="4" fill="#5342bc"><title>№34 · diagnostic_pct = 39.985</title></circle>
+<circle cx="765.125" cy="520.03" r="4" fill="#5342bc"><title>№35 · diagnostic_pct = 39.984</title></circle>
+<circle cx="790.375" cy="520.03" r="4" fill="#5342bc"><title>№36 · diagnostic_pct = 39.985</title></circle>
+<circle cx="815.625" cy="520.03" r="4" fill="#5342bc"><title>№37 · diagnostic_pct = 39.984</title></circle>
+<circle cx="840.875" cy="520.03" r="4" fill="#5342bc"><title>№38 · diagnostic_pct = 39.985</title></circle>
+<circle cx="866.125" cy="520.03" r="4" fill="#5342bc"><title>№39 · diagnostic_pct = 39.984</title></circle>
+<circle cx="891.375" cy="520.03" r="4" fill="#5342bc"><title>№40 · diagnostic_pct = 39.985</title></circle>
+<circle cx="916.625" cy="579.81" r="4" fill="#5342bc"><title>№43 · diagnostic_pct = 10.094</title></circle>
+<circle cx="941.875" cy="579.81" r="4" fill="#5342bc"><title>№44 · diagnostic_pct = 10.094</title></circle>
+<circle cx="967.125" cy="579.81" r="4" fill="#5342bc"><title>№45 · diagnostic_pct = 10.094</title></circle>
+<circle cx="992.375" cy="579.81" r="4" fill="#5342bc"><title>№46 · diagnostic_pct = 10.094</title></circle>
+<circle cx="1017.625" cy="579.81" r="4" fill="#5342bc"><title>№47 · diagnostic_pct = 10.094</title></circle>
+<circle cx="1042.875" cy="579.81" r="4" fill="#5342bc"><title>№48 · diagnostic_pct = 10.094</title></circle>
+<circle cx="1068.125" cy="579.81" r="4" fill="#5342bc"><title>№49 · diagnostic_pct = 10.094</title></circle>
+<circle cx="1093.375" cy="579.81" r="4" fill="#5342bc"><title>№50 · diagnostic_pct = 10.094</title></circle>
+<polyline points="108.62,600.00 133.88,600.00 159.12,600.00 184.38,600.00 209.62,600.00 234.88,600.00 260.12,600.00 285.38,600.00 310.62,560.40 335.88,560.40 361.12,560.40 386.38,560.40 411.62,560.40 436.88,560.40 462.12,560.40 487.38,560.40 512.62,579.81 537.88,579.81 563.12,579.81 588.38,579.81 613.62,579.81 638.88,579.81 664.12,579.81 689.38,579.81 714.62,520.03 739.88,520.03 765.12,520.03 790.38,520.03 815.62,520.03 840.88,520.03 866.12,520.03 891.38,520.03 916.62,579.81 941.88,579.81 967.12,579.81 992.38,579.81 1017.62,579.81 1042.88,579.81 1068.12,579.81 1093.38,579.81" fill="none" stroke="#5342bc" stroke-width="2"/>
+<text x="96" y="674" text-anchor="start" font-size="17">Номер вызова · прогрев пропущен</text>
+<rect x="535" y="659" width="16" height="16" fill="#9d3e13"/>
+<text x="559" y="674" text-anchor="start" font-size="17">До вызова</text>
+<rect x="763" y="659" width="16" height="16" fill="#5342bc"/>
+<text x="787" y="674" text-anchor="start" font-size="17">Во время · диагностика</text>
+</svg>

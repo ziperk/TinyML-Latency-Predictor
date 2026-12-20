@@ -1,0 +1,110 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6180
+load:0x40078000,len:15852
+load:0x40080400,len:3876
+entry 0x4008063c
+I (27) boot: ESP-IDF v5.5.6 2nd stage bootloader
+I (27) boot: compile time Dec 15 2026 18:43:24
+I (28) boot: chip revision: v3.1
+I (29) boot.esp32: SPI Speed      : 40MHz
+I (32) boot.esp32: SPI Mode       : DIO
+I (36) boot.esp32: SPI Flash Size : 4MB
+I (39) boot: Partition Table:
+I (42) boot: ## Label            Usage          Type ST Offset   Length
+I (48) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (55) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (61) boot:  2 factory          factory app      00 00 00010000 00100000
+I (68) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0ff48h ( 65352) map
+I (98) esp_image: segment 1: paddr=0001ff70 vaddr=3ffb0000 size=000a8h (   168) load
+I (98) esp_image: segment 2: paddr=00020020 vaddr=400d0020 size=1e24ch (123468) map
+I (144) esp_image: segment 3: paddr=0003e274 vaddr=3ffb00a8 size=0261ch (  9756) load
+I (148) esp_image: segment 4: paddr=00040898 vaddr=40080000 size=0c770h ( 51056) load
+I (168) esp_image: segment 5: paddr=0004d010 vaddr=50000000 size=00020h (    32) load
+I (175) boot: Loaded app from partition at offset 0x10000
+I (182) cpu_start: Multicore app
+I (190) cpu_start: GPIO 3 and 1 are used as console UART I/O pins
+I (190) cpu_start: Pro cpu start user code
+I (190) cpu_start: cpu freq: 160000000 Hz
+I (192) app_init: Application information:
+I (196) app_init: Project name:     tinyml_control
+I (200) app_init: App version:      7f6abea-dirty
+I (205) app_init: Compile time:     Dec 21 2026 02:54:31
+I (210) app_init: ELF file SHA256:  90d0fc717...
+I (214) app_init: ESP-IDF:          v5.5.6
+I (218) efuse_init: Min chip rev:     v0.0
+I (222) efuse_init: Max chip rev:     v3.99 
+I (226) efuse_init: Chip rev:         v3.1
+I (230) heap_init: Initializing. RAM available for dynamic allocation:
+I (236) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM
+I (241) heap_init: At 3FFBF6B8 len 00020948 (130 KiB): DRAM
+I (246) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+I (252) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+I (257) heap_init: At 4008C770 len 00013890 (78 KiB): IRAM
+I (263) spi_flash: detected chip: generic
+I (266) spi_flash: flash io: dio
+I (270) main_task: Started on CPU0
+I (270) main_task: Calling app_main()
+Arena reserved=40960 used=6812 model_bytes=18800
+I (280) main_task: Returned from app_main()
+READY3 esp32-01-53 90d0fc717cd9211352e156b55e01cad834e4ee3d79d298ffdddb1e3ec6607a5d
+TML3 {"kind":"cost","profile":"control","busy_us":0,"step_us":1,"scale_us":999979,"empty95_us":1,"read95_us":1}
+TML3 {"kind":"sample","seq":1,"profile":"control","busy_us":0,"warmup":true,"reads":1,"pre_start":1098739,"pre_end":1148033,"pre_cpu":0,"start":1148042,"end":1402841,"post_end":1402862,"during_cpu":0,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":2,"profile":"control","busy_us":0,"warmup":true,"reads":2,"pre_start":1423468,"pre_end":1468033,"pre_cpu":0,"start":1468034,"end":1720685,"post_end":1720706,"during_cpu":0,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":3,"profile":"control","busy_us":0,"warmup":false,"reads":1,"pre_start":1741304,"pre_end":1788033,"pre_cpu":0,"start":1788034,"end":2040701,"post_end":2040722,"during_cpu":0,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":4,"profile":"control","busy_us":0,"warmup":false,"reads":2,"pre_start":2061399,"pre_end":2108033,"pre_cpu":0,"start":2108034,"end":2360685,"post_end":2360706,"during_cpu":0,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":5,"profile":"control","busy_us":0,"warmup":false,"reads":1,"pre_start":2381391,"pre_end":2428033,"pre_cpu":0,"start":2428034,"end":2680701,"post_end":2680722,"during_cpu":0,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":6,"profile":"control","busy_us":0,"warmup":false,"reads":2,"pre_start":2701399,"pre_end":2748033,"pre_cpu":0,"start":2748034,"end":3000685,"post_end":3000706,"during_cpu":0,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":7,"profile":"control","busy_us":0,"warmup":false,"reads":1,"pre_start":3021391,"pre_end":3068033,"pre_cpu":0,"start":3068034,"end":3320701,"post_end":3320722,"during_cpu":0,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":8,"profile":"control","busy_us":0,"warmup":false,"reads":2,"pre_start":3341399,"pre_end":3388033,"pre_cpu":0,"start":3388034,"end":3640685,"post_end":3640706,"during_cpu":0,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":9,"profile":"control","busy_us":0,"warmup":false,"reads":1,"pre_start":3661391,"pre_end":3708033,"pre_cpu":0,"start":3708034,"end":3960701,"post_end":3960722,"during_cpu":0,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":10,"profile":"control","busy_us":0,"warmup":false,"reads":2,"pre_start":3981399,"pre_end":4028033,"pre_cpu":0,"start":4028034,"end":4280685,"post_end":4280706,"during_cpu":0,"output":[-128,-109,-77,58]}
+TML3 {"kind":"cost","profile":"constant","busy_us":2000,"step_us":1,"scale_us":999979,"empty95_us":1,"read95_us":7}
+TML3 {"kind":"sample","seq":11,"profile":"constant","busy_us":2000,"warmup":true,"reads":1,"pre_start":4341393,"pre_end":4390050,"pre_cpu":10070,"start":4390054,"end":4705456,"post_end":4705480,"during_cpu":62435,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":12,"profile":"constant","busy_us":2000,"warmup":true,"reads":2,"pre_start":4727223,"pre_end":4770053,"pre_cpu":10070,"start":4770059,"end":5085382,"post_end":5085408,"during_cpu":62435,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":13,"profile":"constant","busy_us":2000,"warmup":false,"reads":1,"pre_start":5107152,"pre_end":5150050,"pre_cpu":10070,"start":5150054,"end":5465393,"post_end":5465417,"during_cpu":62435,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":14,"profile":"constant","busy_us":2000,"warmup":false,"reads":2,"pre_start":5487228,"pre_end":5530053,"pre_cpu":10070,"start":5530059,"end":5845382,"post_end":5845408,"during_cpu":62435,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":15,"profile":"constant","busy_us":2000,"warmup":false,"reads":1,"pre_start":5867228,"pre_end":5910050,"pre_cpu":10070,"start":5910054,"end":6225393,"post_end":6225417,"during_cpu":62435,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":16,"profile":"constant","busy_us":2000,"warmup":false,"reads":2,"pre_start":6247228,"pre_end":6290053,"pre_cpu":10070,"start":6290059,"end":6605382,"post_end":6605408,"during_cpu":62435,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":17,"profile":"constant","busy_us":2000,"warmup":false,"reads":1,"pre_start":6627228,"pre_end":6670050,"pre_cpu":10070,"start":6670054,"end":6985393,"post_end":6985417,"during_cpu":62435,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":18,"profile":"constant","busy_us":2000,"warmup":false,"reads":2,"pre_start":7007228,"pre_end":7050053,"pre_cpu":10070,"start":7050059,"end":7365382,"post_end":7365408,"during_cpu":62435,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":19,"profile":"constant","busy_us":2000,"warmup":false,"reads":1,"pre_start":7387228,"pre_end":7430050,"pre_cpu":10070,"start":7430054,"end":7745393,"post_end":7745417,"during_cpu":62435,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":20,"profile":"constant","busy_us":2000,"warmup":false,"reads":2,"pre_start":7767228,"pre_end":7810053,"pre_cpu":10070,"start":7810059,"end":8125382,"post_end":8125408,"during_cpu":62435,"output":[-128,-109,-77,58]}
+TML3 {"kind":"cost","profile":"low1","busy_us":1000,"step_us":1,"scale_us":999979,"empty95_us":1,"read95_us":7}
+TML3 {"kind":"sample","seq":21,"profile":"low1","busy_us":1000,"warmup":true,"reads":1,"pre_start":8180044,"pre_end":8229051,"pre_cpu":5070,"start":8229054,"end":8510358,"post_end":8510381,"during_cpu":28393,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":22,"profile":"low1","busy_us":1000,"warmup":true,"reads":2,"pre_start":8531685,"pre_end":8579053,"pre_cpu":5070,"start":8579059,"end":8860304,"post_end":8860330,"during_cpu":28393,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":23,"profile":"low1","busy_us":1000,"warmup":false,"reads":1,"pre_start":8881634,"pre_end":8929051,"pre_cpu":5070,"start":8929054,"end":9210314,"post_end":9210337,"during_cpu":28393,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":24,"profile":"low1","busy_us":1000,"warmup":false,"reads":2,"pre_start":9231720,"pre_end":9279053,"pre_cpu":5070,"start":9279059,"end":9560304,"post_end":9560330,"during_cpu":28393,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":25,"profile":"low1","busy_us":1000,"warmup":false,"reads":1,"pre_start":9581721,"pre_end":9629051,"pre_cpu":5070,"start":9629054,"end":9910314,"post_end":9910337,"during_cpu":28393,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":26,"profile":"low1","busy_us":1000,"warmup":false,"reads":2,"pre_start":9931720,"pre_end":9979053,"pre_cpu":5070,"start":9979059,"end":10260304,"post_end":10260330,"during_cpu":28393,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":27,"profile":"low1","busy_us":1000,"warmup":false,"reads":1,"pre_start":10281895,"pre_end":10329051,"pre_cpu":5070,"start":10329054,"end":10610314,"post_end":10610337,"during_cpu":28393,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":28,"profile":"low1","busy_us":1000,"warmup":false,"reads":2,"pre_start":10632156,"pre_end":10679053,"pre_cpu":5070,"start":10679059,"end":10960304,"post_end":10960330,"during_cpu":28393,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":29,"profile":"low1","busy_us":1000,"warmup":false,"reads":1,"pre_start":10982157,"pre_end":11029051,"pre_cpu":5070,"start":11029054,"end":11310314,"post_end":11310337,"during_cpu":28393,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":30,"profile":"low1","busy_us":1000,"warmup":false,"reads":2,"pre_start":11332156,"pre_end":11379053,"pre_cpu":5070,"start":11379059,"end":11660304,"post_end":11660330,"during_cpu":28393,"output":[-128,-109,-77,58]}
+TML3 {"kind":"cost","profile":"high","busy_us":4000,"step_us":1,"scale_us":999979,"empty95_us":1,"read95_us":7}
+TML3 {"kind":"sample","seq":31,"profile":"high","busy_us":4000,"warmup":true,"reads":1,"pre_start":11723043,"pre_end":11772050,"pre_cpu":20070,"start":11772054,"end":12193716,"post_end":12193740,"during_cpu":168589,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":32,"profile":"high","busy_us":4000,"warmup":true,"reads":2,"pre_start":12215655,"pre_end":12262053,"pre_cpu":20070,"start":12262059,"end":12683662,"post_end":12683688,"during_cpu":168589,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":33,"profile":"high","busy_us":4000,"warmup":false,"reads":1,"pre_start":12705603,"pre_end":12752050,"pre_cpu":20070,"start":12752054,"end":13173673,"post_end":13173696,"during_cpu":168589,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":34,"profile":"high","busy_us":4000,"warmup":false,"reads":2,"pre_start":13195690,"pre_end":13242053,"pre_cpu":20070,"start":13242059,"end":13663662,"post_end":13663688,"during_cpu":168589,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":35,"profile":"high","busy_us":4000,"warmup":false,"reads":1,"pre_start":13685690,"pre_end":13732050,"pre_cpu":20070,"start":13732054,"end":14153673,"post_end":14153696,"during_cpu":168589,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":36,"profile":"high","busy_us":4000,"warmup":false,"reads":2,"pre_start":14175690,"pre_end":14222053,"pre_cpu":20070,"start":14222059,"end":14643662,"post_end":14643688,"during_cpu":168589,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":37,"profile":"high","busy_us":4000,"warmup":false,"reads":1,"pre_start":14665690,"pre_end":14712050,"pre_cpu":20070,"start":14712054,"end":15133673,"post_end":15133696,"during_cpu":168589,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":38,"profile":"high","busy_us":4000,"warmup":false,"reads":2,"pre_start":15155690,"pre_end":15202053,"pre_cpu":20070,"start":15202059,"end":15623662,"post_end":15623688,"during_cpu":168589,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":39,"profile":"high","busy_us":4000,"warmup":false,"reads":1,"pre_start":15645690,"pre_end":15692050,"pre_cpu":20070,"start":15692054,"end":16113673,"post_end":16113696,"during_cpu":168589,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":40,"profile":"high","busy_us":4000,"warmup":false,"reads":2,"pre_start":16135690,"pre_end":16182053,"pre_cpu":20070,"start":16182059,"end":16603662,"post_end":16603688,"during_cpu":168589,"output":[-128,-109,-77,58]}
+TML3 {"kind":"cost","profile":"low2","busy_us":1000,"step_us":1,"scale_us":999979,"empty95_us":1,"read95_us":7}
+TML3 {"kind":"sample","seq":41,"profile":"low2","busy_us":1000,"warmup":true,"reads":1,"pre_start":16660044,"pre_end":16709051,"pre_cpu":5070,"start":16709054,"end":16990352,"post_end":16990375,"during_cpu":28393,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":42,"profile":"low2","busy_us":1000,"warmup":true,"reads":2,"pre_start":17012116,"pre_end":17059053,"pre_cpu":5070,"start":17059059,"end":17340304,"post_end":17340330,"during_cpu":28393,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":43,"profile":"low2","busy_us":1000,"warmup":false,"reads":1,"pre_start":17362070,"pre_end":17409051,"pre_cpu":5070,"start":17409054,"end":17690314,"post_end":17690337,"during_cpu":28393,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":44,"profile":"low2","busy_us":1000,"warmup":false,"reads":2,"pre_start":17712157,"pre_end":17759053,"pre_cpu":5070,"start":17759059,"end":18040304,"post_end":18040330,"during_cpu":28393,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":45,"profile":"low2","busy_us":1000,"warmup":false,"reads":1,"pre_start":18062157,"pre_end":18109051,"pre_cpu":5070,"start":18109054,"end":18390314,"post_end":18390337,"during_cpu":28393,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":46,"profile":"low2","busy_us":1000,"warmup":false,"reads":2,"pre_start":18412157,"pre_end":18459053,"pre_cpu":5070,"start":18459059,"end":18740304,"post_end":18740330,"during_cpu":28393,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":47,"profile":"low2","busy_us":1000,"warmup":false,"reads":1,"pre_start":18762157,"pre_end":18809051,"pre_cpu":5070,"start":18809054,"end":19090314,"post_end":19090337,"during_cpu":28393,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":48,"profile":"low2","busy_us":1000,"warmup":false,"reads":2,"pre_start":19112157,"pre_end":19159053,"pre_cpu":5070,"start":19159059,"end":19440304,"post_end":19440330,"during_cpu":28393,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":49,"profile":"low2","busy_us":1000,"warmup":false,"reads":1,"pre_start":19462157,"pre_end":19509051,"pre_cpu":5070,"start":19509054,"end":19790314,"post_end":19790337,"during_cpu":28393,"output":[-128,-109,-77,58]}
+TML3 {"kind":"sample","seq":50,"profile":"low2","busy_us":1000,"warmup":false,"reads":2,"pre_start":19812157,"pre_end":19859053,"pre_cpu":5070,"start":19859059,"end":20140304,"post_end":20140330,"during_cpu":28393,"output":[-128,-109,-77,58]}
+TML3 {"kind":"end","count":50}
