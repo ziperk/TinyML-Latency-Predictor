@@ -1,0 +1,11 @@
+{
+  "started": true,
+  "prompt": {
+    "exp": "p20-s",
+    "run": "esp32-01-2",
+    "config_id": "b24245d5b75f2f773e1b31e7263a9749a7b63a4fedd7f6ec168ccaf46eb2720b",
+    "protocol_id": "f96c2b4dccfe153be8ca5f896e45901152f16c189538494f647219a57e6d75a5",
+    "build_id": "345c59707c498402efb4eff9040158afa5dbc65def1c66d0a954fec3d06ae27a"
+  },
+  "sha256": "ce0f077768fea9e9c540acd6fae9bb69d6a93018adef2c5c6f1a8d269a07ff08"
+}
