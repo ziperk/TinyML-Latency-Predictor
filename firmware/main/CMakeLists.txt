@@ -1,5 +1,16 @@
-idf_component_register(SRCS "app_main.cpp"
+idf_component_register(SRCS "app_main.cpp" "model_runner.cpp"
                        PRIV_REQUIRES esp_app_format esp_hw_support esp_system)
 
 # Apply after the default C++ dialect inherited from ESP-IDF.
-set_source_files_properties(app_main.cpp PROPERTIES COMPILE_OPTIONS "-std=c++17")
+set_source_files_properties(app_main.cpp model_runner.cpp PROPERTIES COMPILE_OPTIONS "-std=c++17")
+
+idf_build_get_property(python PYTHON)
+set(model_dir "${CMAKE_CURRENT_SOURCE_DIR}/../model")
+set(header "${CMAKE_CURRENT_BINARY_DIR}/model_data.h")
+add_custom_command(OUTPUT "${header}"
+    COMMAND "${python}" "${model_dir}/embed.py" "${header}"
+    DEPENDS "${model_dir}/embed.py" "${model_dir}/reference.json"
+            "${model_dir}/input.bin" "${model_dir}/micro_speech_quantized.tflite"
+    VERBATIM)
+target_sources(${COMPONENT_LIB} PRIVATE "${header}")
+target_include_directories(${COMPONENT_LIB} PRIVATE "${CMAKE_CURRENT_BINARY_DIR}")

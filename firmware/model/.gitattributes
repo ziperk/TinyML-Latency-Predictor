@@ -1,0 +1,4 @@
+*.tflite binary
+*.bin binary
+reference.json text eol=lf
+LICENSE -text
