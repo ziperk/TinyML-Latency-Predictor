@@ -1,0 +1,13 @@
+version,exp,series,seq,purpose,scope,code,line,evidence,expert_decision,expert_date
+audit-003-v1,load-003-pilot,1669d76888a84ac389d235b79cf6be35,1,pilot,call,warmup,56,sample.warmup,,
+audit-003-v1,load-003-pilot,1669d76888a84ac389d235b79cf6be35,2,pilot,call,warmup,57,sample.warmup,,
+audit-003-v1,load-003-pilot,1669d76888a84ac389d235b79cf6be35,11,pilot,call,warmup,67,sample.warmup,,
+audit-003-v1,load-003-pilot,1669d76888a84ac389d235b79cf6be35,12,pilot,call,warmup,68,sample.warmup,,
+audit-003-v1,load-003-pilot,1669d76888a84ac389d235b79cf6be35,21,pilot,call,warmup,78,sample.warmup,,
+audit-003-v1,load-003-pilot,1669d76888a84ac389d235b79cf6be35,22,pilot,call,warmup,79,sample.warmup,,
+audit-003-v1,load-003-pilot,1669d76888a84ac389d235b79cf6be35,31,pilot,call,warmup,89,sample.warmup,,
+audit-003-v1,load-003-pilot,1669d76888a84ac389d235b79cf6be35,32,pilot,call,warmup,90,sample.warmup,,
+audit-003-v1,load-003-pilot,1669d76888a84ac389d235b79cf6be35,41,pilot,call,warmup,100,sample.warmup,,
+audit-003-v1,load-003-pilot,1669d76888a84ac389d235b79cf6be35,42,pilot,call,warmup,101,sample.warmup,,
+audit-003-v1,load-003-disconnect,642fcc97464f4d6ea382f9cd15334fb5,,fault,attempt,incomplete,57,PortNotOpenError: Attempting to use a port that is not open,,
+audit-003-v1,load-003-disconnect,f02fa0aaad96497ea1d2ff46841cbc87,,retry,attempt,purpose,,retry,,

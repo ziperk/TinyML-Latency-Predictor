@@ -119,7 +119,7 @@ def _entry(row):
         raise PipelineError(2, "retry_link", series)
 
 
-def _verify(row, root):
+def verify_entry(row, root=ROOT):
     series = row["series"]
     relative = Path(row["manifest"])
     try:
@@ -182,7 +182,7 @@ def _verify(row, root):
     return attempt
 
 
-def load_registry(path: Path, *, root: Path = ROOT) -> list[Attempt]:
+def read_entries(path: Path) -> list[dict]:
     registry = _object(_read(path, "registry", path.name), 2, path.name)
     rows = registry.get("attempts")
     if type(registry.get("version")) is not int or registry["version"] != 1 or not isinstance(rows, list):
@@ -203,7 +203,10 @@ def load_registry(path: Path, *, root: Path = ROOT) -> list[Attempt]:
         keys.add(key)
         runs.add(run)
 
-    attempts = [_verify(row, root.resolve()) for row in rows]
+    return rows
+
+
+def validate_links(attempts):
     by_key = {(a.entry["exp"], a.entry["series"]): a for a in attempts}
     for attempt in attempts:
         row = attempt.entry
@@ -215,3 +218,7 @@ def load_registry(path: Path, *, root: Path = ROOT) -> list[Attempt]:
                     or previous.manifest["status"] != "failed"):
                 raise PipelineError(3, "retry_origin", row["series"])
     return sorted(attempts, key=lambda a: (a.started, a.entry["exp"], a.entry["series"]))
+
+
+def load_registry(path: Path, *, root: Path = ROOT) -> list[Attempt]:
+    return validate_links([verify_entry(row, root.resolve()) for row in read_entries(path)])
