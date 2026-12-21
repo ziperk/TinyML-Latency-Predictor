@@ -6,7 +6,7 @@
 
 ## Фаза 1. Подготовка
 
-- [ ] T001 Создать docs/defense/assignment/evidence.md с идентификатором источника из research.md, точным титулом из spec.md и семью строками матрицы по [data-model.md](data-model.md) для Задание.id и Задание.покрытие. FR-01, FR-08.
+- [X] T001 Создать docs/defense/assignment/evidence.md с идентификатором источника из research.md, точным титулом из spec.md и семью строками матрицы по [data-model.md](data-model.md) для Задание.id и Задание.покрытие. FR-01, FR-08.
 
 ## Фаза 2. Основания
 
