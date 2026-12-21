@@ -10,8 +10,8 @@
 
 ## Фаза 2. Основания
 
-- [ ] T002 После T001 заполнить docs/defense/assignment/evidence.md по [data-model.md](data-model.md) для Тезис.статус и Тезис.источник. Сверить №46–48 и №51–53 по quickstart.md, зафиксировать разницу протоколов, расчёт медиан и ограничения. FR-03, FR-05.
-- [ ] T003 [P] После T001 подготовить docs/defense/assignment/navigation.md по [data-model.md](data-model.md) для Слайд.номер, Слайд.режим и Слайд.секунды. Перенести маршруты и время из contracts/defense.md. FR-08.
+- [X] T002 После T001 заполнить docs/defense/assignment/evidence.md по [data-model.md](data-model.md) для Тезис.статус и Тезис.источник. Сверить №46–48 и №51–53 по quickstart.md, зафиксировать разницу протоколов, расчёт медиан и ограничения. FR-03, FR-05.
+- [X] T003 [P] После T001 подготовить docs/defense/assignment/navigation.md по [data-model.md](data-model.md) для Слайд.номер, Слайд.режим и Слайд.секунды. Перенести маршруты и время из contracts/defense.md. FR-08.
 
 ## Фаза 3. US1 · Основной доклад (P1, MVP)
 
