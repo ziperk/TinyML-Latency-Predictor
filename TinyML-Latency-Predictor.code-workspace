@@ -1,0 +1,12 @@
+{
+    "folders": [
+        {
+            "name": "firmware",
+            "path": "firmware"
+        },
+        {
+            "name": "TinyML-Latency-Predictor",
+            "path": "."
+        }
+    ]
+}

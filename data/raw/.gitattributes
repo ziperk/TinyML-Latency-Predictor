@@ -1,0 +1,5 @@
+p20-*/*/* -text
+q20-*/*/* -text
+c20-v1/** -text
+c21-v2/** -text
+load-*/** -text

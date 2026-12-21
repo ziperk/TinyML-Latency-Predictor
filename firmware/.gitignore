@@ -1,0 +1,17 @@
+/build*/
+/private-backups/
+/sdkconfig
+/sdkconfig.old
+/managed_components/
+/compile_commands.json
+/esp_idf_monitor*.log
+*.o
+*.a
+*.elf
+*.map
+*.tmp
+*.swp
+.idea/
+.env*
+.DS_Store
+Thumbs.db

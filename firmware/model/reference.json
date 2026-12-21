@@ -1,0 +1,39 @@
+{
+  "expected": [
+    -128,
+    -109,
+    -77,
+    58
+  ],
+  "input": {
+    "dtype": "int8",
+    "scale": 0.10171568393707275,
+    "shape": [
+      1,
+      1960
+    ],
+    "zero_point": -128
+  },
+  "input_id": "b1b7d8cd25bf7c3f803225ba9bd049e4038472b97b533bd70ea7745d6c2b741e",
+  "model_id": "09e5e2a9dfb2d8ed78802bf18ce297bff54281a66ca18e0c23d69ca14f822a83",
+  "offset_one": [
+    -128,
+    -107,
+    -98,
+    77
+  ],
+  "output": {
+    "dtype": "int8",
+    "scale": 0.00390625,
+    "shape": [
+      1,
+      4
+    ],
+    "zero_point": -128
+  },
+  "resolver": "BUILTIN_REF",
+  "runtime": "ai-edge-litert",
+  "threads": 1,
+  "tolerance": 0,
+  "version": "2.5.0"
+}
