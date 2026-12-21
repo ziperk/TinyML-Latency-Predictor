@@ -1,0 +1,52 @@
+{
+  "attempts": [
+    {
+      "board": "esp32-01",
+      "build_id": "90d0fc717cd9211352e156b55e01cad834e4ee3d79d298ffdddb1e3ec6607a5d",
+      "config_id": null,
+      "config_reason": "legacy_missing_config_id",
+      "device_run": "esp32-01-51",
+      "exp": "load-003-pilot",
+      "format": "TML3-v1",
+      "group_id": "load-003-pilot",
+      "manifest": "data/raw/load-003-pilot/1669d76888a84ac389d235b79cf6be35/manifest.json",
+      "manifest_sha256": "c7ad4050e091078b7be7418a1cec113ff8383521a397a3bfbde78a47d156127d",
+      "purpose": "pilot",
+      "series": "1669d76888a84ac389d235b79cf6be35",
+      "source": "hardware"
+    },
+    {
+      "board": "esp32-01",
+      "build_id": "90d0fc717cd9211352e156b55e01cad834e4ee3d79d298ffdddb1e3ec6607a5d",
+      "config_id": null,
+      "config_reason": "legacy_missing_config_id",
+      "device_run": "esp32-01-52",
+      "exp": "load-003-disconnect",
+      "format": "TML3-v1",
+      "group_id": "load-003-disconnect",
+      "manifest": "data/raw/load-003-disconnect/642fcc97464f4d6ea382f9cd15334fb5/manifest.json",
+      "manifest_sha256": "755107fc5c6ef10187b2d4ebff1324b3ee069cd6aae238a717b13018d2c9fe87",
+      "purpose": "fault",
+      "series": "642fcc97464f4d6ea382f9cd15334fb5",
+      "source": "hardware"
+    },
+    {
+      "board": "esp32-01",
+      "build_id": "90d0fc717cd9211352e156b55e01cad834e4ee3d79d298ffdddb1e3ec6607a5d",
+      "config_id": null,
+      "config_reason": "legacy_missing_config_id",
+      "device_run": "esp32-01-53",
+      "exp": "load-003-disconnect",
+      "format": "TML3-v1",
+      "group_id": "load-003-disconnect",
+      "manifest": "data/raw/load-003-disconnect/f02fa0aaad96497ea1d2ff46841cbc87/manifest.json",
+      "manifest_sha256": "914d1e6a4c672e35a408deb7b86fe566f0efba200b0be4d688f813991c5a87d8",
+      "purpose": "retry",
+      "retry_of": "642fcc97464f4d6ea382f9cd15334fb5",
+      "series": "f02fa0aaad96497ea1d2ff46841cbc87",
+      "source": "hardware"
+    }
+  ],
+  "rules_sha256": "8ef4d28d8f6aca240cf1b326cd88ca7c75f6b9a5a2ac43f9132e939173053196",
+  "version": 1
+}
